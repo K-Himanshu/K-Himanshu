@@ -35,13 +35,13 @@ Recently, I'm exploring how to **automate data workflows using AI**, including L
 
 ## 📂 Featured Projects
 
-### 🧠 [Prompt-to-SQL DBT Generator](https://github.com/YOUR_USERNAME/prompt-to-sql-dbt)
+### 🧠 [Prompt-to-SQL DBT Generator](https://github.com/K-Himanshu/query-rx-oncology)
 > LLM-powered SQL and YAML generator to speed up dbt development from natural language prompts.
 
-### 🏥 [Healthcare Medallion Architecture](https://github.com/YOUR_USERNAME/healthcare-dbt-medallion)
+### 🏥 [Healthcare Medallion Architecture](https://github.com/K-Himanshu/demo-dbt)
 > Bronze ➝ Silver ➝ Gold dbt project that standardizes and reconciles multi-source patient data.
 
-### 🤖 [NLP Query Translator](https://github.com/YOUR_USERNAME/nlq-to-sql)
+### 🤖 [NLP Query Translator](https://github.com/K-Himanshu/query-rx-oncology)
 > Converts natural language queries into SQL using OpenAI + SQL parsing libraries.
 
 ---

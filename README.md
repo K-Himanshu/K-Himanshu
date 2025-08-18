@@ -6,7 +6,7 @@
 
 ## 🚀 About Me
 
-I'm a data engineer with 3+ years of experience working in large-scale data pipelines, primarily in the healthcare domain. My work spans across cloud platforms like **Azure**, orchestration tools like **Azure Data Factory**, and transformation tools like **dbt** in **Databricks**.
+I'm a data engineer with 4+ years of experience working in large-scale data pipelines, primarily in the healthcare domain. My work spans across cloud platforms like **Azure**, orchestration tools like **Azure Data Factory**, and transformation tools like **dbt** in **Databricks**.
 
 Recently, I'm exploring how to **automate data workflows using AI**, including LLMs (e.g., GPT, Code Llama) to generate SQL models and augment metadata pipelines.
 
